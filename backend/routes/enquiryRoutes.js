@@ -1,0 +1,11 @@
+import express from "express";
+import {protect} from "../middleware/authMiddleware.js";
+import {createTravelEnquiry,listMyEnquiries,getMyEnquiry} from "../controllers/enquiryController.js";
+import {enquirySubmissionLimiter} from "../middleware/rateLimitMiddleware.js";
+const router=express.Router();
+const optionalProtect=(req,res,next)=>req.headers.authorization?protect(req,res,next):next();
+router.post("/",enquirySubmissionLimiter,optionalProtect,createTravelEnquiry);
+router.use(protect);
+router.get("/mine",listMyEnquiries);
+router.get("/:id",getMyEnquiry);
+export default router;

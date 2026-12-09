@@ -1,0 +1,530 @@
+
+.saved-itineraries-page {
+  min-height: 100vh;
+  background: #f7faf9;
+  padding: 35px 20px 70px;
+  color: #173e3a;
+}
+
+.saved-itineraries-container {
+  max-width: 1180px;
+  margin: auto;
+}
+
+.saved-itineraries-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  font-size: 13px;
+  color: #82918e;
+}
+
+.saved-itineraries-breadcrumb a {
+  text-decoration: none;
+  color: #647b77;
+}
+
+.saved-itineraries-breadcrumb a:hover {
+  color: #20a997;
+}
+
+.saved-itineraries-breadcrumb strong {
+  color: #073b3a;
+}
+
+.saved-itineraries-hero {
+  background: linear-gradient(125deg, #073b3a, #0c625a);
+  border-radius: 22px;
+  padding: 48px 55px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  color: white;
+}
+
+.saved-itineraries-eyebrow {
+  color: #8de3d5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.saved-itineraries-hero h1 {
+  color: white;
+  font-size: clamp(30px, 4vw, 43px);
+  margin: 14px 0;
+}
+
+.saved-itineraries-hero h1 span {
+  color: #5bd8c5;
+}
+
+.saved-itineraries-hero p {
+  color: #d1e5e0;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 580px;
+}
+
+.saved-itineraries-hero > div:first-child > a {
+  display: inline-block;
+  margin-top: 18px;
+  background: #20b8a8;
+  color: white;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.25s;
+}
+
+.saved-itineraries-hero > div:first-child > a:hover {
+  background: #15998c;
+  transform: translateY(-2px);
+}
+
+.saved-hero-icon {
+  width: 160px;
+  height: 160px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.08);
+  display: grid;
+  place-items: center;
+  font-size: 75px;
+}
+
+.saved-itineraries-content {
+  margin-top: 60px;
+}
+
+.saved-itineraries-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.saved-itineraries-heading span {
+  color: #20a997;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.saved-itineraries-heading h2 {
+  color: #073b3a;
+  font-size: 29px;
+  margin: 8px 0;
+}
+
+.saved-itineraries-heading p {
+  color: #82918e;
+  font-size: 13px;
+  margin: 0;
+}
+
+.saved-itineraries-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.saved-search-box {
+  flex: 1;
+  max-width: 500px;
+  background: white;
+  border: 1px solid #e3ece8;
+  border-radius: 9px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.saved-search-box span {
+  color: #20a997;
+  font-size: 25px;
+}
+
+.saved-search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 14px 0;
+  font-size: 13px;
+  color: #173e3a;
+  background: transparent;
+}
+
+.saved-itineraries-toolbar select {
+  min-width: 190px;
+  padding: 14px;
+  border: 1px solid #e3ece8;
+  background: white;
+  color: #45615b;
+  border-radius: 9px;
+  outline: none;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.saved-itineraries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.saved-trip-card {
+  background: white;
+  border: 1px solid #e5eeeb;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.25s;
+}
+
+.saved-trip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(7, 59, 58, 0.08);
+}
+
+.saved-trip-image {
+  height: 165px;
+  background: linear-gradient(135deg, #0c665d, #56b8a5);
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.saved-trip-image > span:first-child {
+  font-size: 65px;
+}
+
+.saved-trip-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: white;
+  color: #168e80;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.saved-delete-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 35px;
+  height: 35px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #c04e4e;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.saved-delete-btn:hover {
+  background: #ffe8e8;
+}
+
+.saved-trip-details {
+  padding: 20px;
+}
+
+.saved-trip-category {
+  color: #20a997;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.saved-trip-details h3 {
+  color: #073b3a;
+  font-size: 21px;
+  margin: 9px 0 5px;
+  text-transform: capitalize;
+}
+
+.saved-trip-location {
+  color: #82918e;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.saved-trip-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-top: 1px solid #edf1ef;
+  border-bottom: 1px solid #edf1ef;
+  padding: 15px 0;
+}
+
+.saved-trip-meta span {
+  color: #657b75;
+  font-size: 12px;
+}
+
+.saved-trip-budget {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 0;
+}
+
+.saved-trip-budget small {
+  color: #82918e;
+  font-size: 11px;
+}
+
+.saved-trip-budget strong {
+  color: #0b766c;
+  font-size: 17px;
+}
+
+.saved-trip-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.saved-trip-actions button {
+  padding: 11px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.saved-view-btn {
+  background: #073b3a;
+  border: 1px solid #073b3a;
+  color: white;
+}
+
+.saved-view-btn:hover {
+  background: #20a997;
+  border-color: #20a997;
+}
+
+.saved-edit-btn {
+  background: #eaf7f4;
+  border: 1px solid #d6eee8;
+  color: #168e80;
+}
+
+.saved-edit-btn:hover {
+  background: #d7f0e9;
+}
+
+.saved-empty-state {
+  background: white;
+  border: 1px dashed #b9d8d0;
+  border-radius: 16px;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.saved-empty-state > span {
+  font-size: 55px;
+}
+
+.saved-empty-state h3 {
+  color: #073b3a;
+  font-size: 22px;
+  margin: 18px 0 10px;
+}
+
+.saved-empty-state p {
+  color: #82918e;
+  font-size: 13px;
+  line-height: 1.7;
+  max-width: 480px;
+  margin: 0 auto 22px;
+}
+
+.saved-empty-state a {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #073b3a;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.saved-itineraries-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.saved-itineraries-footer a {
+  color: #168e80;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* Details Modal */
+
+.saved-trip-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(3, 30, 28, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.saved-trip-modal {
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 17px;
+  padding: 27px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.saved-trip-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid #edf1ef;
+  padding-bottom: 18px;
+}
+
+.saved-trip-modal-header span {
+  color: #20a997;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.saved-trip-modal-header h2 {
+  color: #073b3a;
+  margin: 8px 0 0;
+  text-transform: capitalize;
+}
+
+.saved-trip-modal-header button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: #f0f5f3;
+  color: #073b3a;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.saved-trip-modal-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  padding: 25px 0;
+}
+
+.saved-trip-modal-content small {
+  display: block;
+  color: #82918e;
+  font-size: 11px;
+  margin-bottom: 7px;
+}
+
+.saved-trip-modal-content strong {
+  color: #173e3a;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.saved-trip-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.saved-trip-modal-actions button {
+  padding: 12px 17px;
+  border-radius: 8px;
+  border: none;
+  background: #073b3a;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.saved-trip-modal-actions button:last-child {
+  background: #eaf2ef;
+  color: #365a53;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .saved-itineraries-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .saved-itineraries-hero {
+    padding: 35px;
+  }
+}
+
+@media (max-width: 600px) {
+  .saved-itineraries-page {
+    padding: 22px 14px 45px;
+  }
+
+  .saved-itineraries-hero {
+    padding: 28px 22px;
+  }
+
+  .saved-hero-icon {
+    display: none;
+  }
+
+  .saved-itineraries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .saved-itineraries-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .saved-search-box {
+    max-width: none;
+  }
+
+  .saved-itineraries-toolbar select {
+    width: 100%;
+  }
+
+  .saved-itineraries-footer {
+    flex-direction: column;
+  }
+
+  .saved-trip-modal-content {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+}

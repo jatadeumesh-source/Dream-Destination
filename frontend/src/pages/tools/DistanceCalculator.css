@@ -1,0 +1,340 @@
+
+.distance-page {
+  min-height: 100vh;
+  padding-bottom: 70px;
+  background: #f7faf9;
+  color: #173d3a;
+}
+
+.distance-hero {
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  padding: 55px 8%;
+  background: linear-gradient(120deg, #073b3a, #087b70);
+  color: white;
+}
+
+.distance-hero-content {
+  max-width: 750px;
+}
+
+.distance-eyebrow {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #72e0d0;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.distance-hero h1 {
+  margin: 0 0 14px;
+  font-size: clamp(32px, 5vw, 48px);
+  font-weight: 800;
+}
+
+.distance-hero p {
+  max-width: 600px;
+  margin: 0;
+  color: #d8eeea;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.distance-main {
+  width: 84%;
+  max-width: 1150px;
+  margin: 55px auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 25px;
+  align-items: stretch;
+}
+
+.distance-card,
+.distance-info-card {
+  padding: 32px;
+  border: 1px solid #e5eeeb;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 10px 35px rgba(7, 59, 58, 0.06);
+}
+
+.distance-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.distance-heading-icon,
+.distance-info-icon {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #e5f7f3;
+  font-size: 25px;
+}
+
+.distance-heading h2 {
+  margin: 0 0 5px;
+  font-size: 22px;
+}
+
+.distance-heading p {
+  margin: 0;
+  color: #788b87;
+  font-size: 13px;
+}
+
+.distance-fields {
+  display: grid;
+  grid-template-columns: 1fr 45px 1fr;
+  align-items: end;
+  gap: 12px;
+}
+
+.distance-field label {
+  display: block;
+  margin-bottom: 9px;
+  color: #244944;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.distance-field select {
+  width: 100%;
+  height: 52px;
+  padding: 0 12px;
+  border: 1px solid #dce9e5;
+  border-radius: 10px;
+  outline: none;
+  background: #fbfdfc;
+  color: #173d3a;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.distance-field select:focus {
+  border-color: #20b8a8;
+  box-shadow: 0 0 0 3px rgba(32, 184, 168, 0.1);
+}
+
+.distance-swap {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 5px;
+  border: 1px solid #dce9e5;
+  border-radius: 50%;
+  background: #eff8f5;
+  color: #087b70;
+  font-size: 25px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.distance-swap:hover {
+  background: #087b70;
+  color: white;
+  transform: rotate(180deg);
+}
+
+.distance-calculate-btn {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  border: none;
+  border-radius: 11px;
+  background: #087b70;
+  color: white;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.distance-calculate-btn:hover {
+  background: #073b3a;
+  transform: translateY(-2px);
+}
+
+.distance-calculate-btn span {
+  font-size: 20px;
+}
+
+.distance-error {
+  margin: 15px 0 0;
+  color: #c43e3e;
+  font-size: 13px;
+}
+
+.distance-result {
+  margin-top: 28px;
+  padding: 25px;
+  border: 1px solid #d6eee7;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #effaf6, #e4f6f1);
+  text-align: center;
+}
+
+.distance-result-label {
+  color: #087b70;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.distance-result h2 {
+  margin: 12px 0;
+  color: #073b3a;
+  font-size: 43px;
+}
+
+.distance-result h2 small {
+  font-size: 20px;
+}
+
+.distance-result > p {
+  margin: 0;
+  color: #45635a;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.distance-result > p span {
+  padding: 0 8px;
+  color: #20a99a;
+}
+
+.distance-result-note {
+  margin-top: 17px;
+  color: #71847e;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.distance-info-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.distance-info-icon {
+  margin-bottom: 20px;
+}
+
+.distance-info-card h2 {
+  margin: 0 0 12px;
+  font-size: 23px;
+}
+
+.distance-info-card > p {
+  margin: 0;
+  color: #71847e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.distance-info-points {
+  display: grid;
+  gap: 17px;
+  margin-top: 28px;
+}
+
+.distance-info-points > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.distance-info-points span {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 10px;
+  background: #eff8f5;
+  font-size: 18px;
+}
+
+.distance-info-points p {
+  margin: 0;
+  color: #45635a;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.distance-disclaimer {
+  width: 84%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 17px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border: 1px solid #f0e4c7;
+  border-radius: 12px;
+  background: #fff9ec;
+  color: #806b3e;
+}
+
+.distance-disclaimer span {
+  font-size: 18px;
+}
+
+.distance-disclaimer p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+  .distance-main {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .distance-hero {
+    min-height: 240px;
+    padding: 40px 6%;
+  }
+
+  .distance-main,
+  .distance-disclaimer {
+    width: 90%;
+    margin-top: 30px;
+  }
+
+  .distance-card,
+  .distance-info-card {
+    padding: 22px;
+  }
+
+  .distance-fields {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .distance-swap {
+    justify-self: center;
+    margin: 0;
+    transform: rotate(90deg);
+  }
+
+  .distance-swap:hover {
+    transform: rotate(270deg);
+  }
+
+  .distance-result h2 {
+    font-size: 35px;
+  }
+}

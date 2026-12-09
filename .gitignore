@@ -1,0 +1,30 @@
+
+# Dependencies
+**/node_modules/
+
+# Build files
+**/dist/
+**/build/
+**/coverage/
+
+# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Private database backups
+*backup*.sql
+*_backup.sql
+*.dump
+
+# Local uploads
+**/uploads/

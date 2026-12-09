@@ -1,0 +1,253 @@
+
+.payment-result-page {
+  min-height: 100vh;
+  padding: 35px 20px;
+  background: #f4e9d8;
+  color: #183b39;
+  font-family: inherit;
+}
+
+.result-container {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.result-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.result-brand {
+  color: #073b3a;
+  font-size: 23px;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: -0.7px;
+}
+
+.result-brand span {
+  color: #20b8a8;
+}
+
+.result-demo-label {
+  padding: 8px 13px;
+  border-radius: 30px;
+  background: #fff3d9;
+  color: #93651e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.result-card {
+  padding: 48px 55px;
+  border: 1px solid rgba(7, 59, 58, 0.08);
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 15px 50px rgba(7, 59, 58, 0.08);
+  text-align: center;
+}
+
+.result-icon {
+  display: flex;
+  width: 76px;
+  height: 76px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.result-icon.success {
+  background: #e3f7ee;
+  color: #168653;
+}
+
+.result-icon.failed {
+  background: #fff0ed;
+  color: #d64d3e;
+}
+
+.result-icon:not(.success):not(.failed) {
+  background: #fff3d9;
+  color: #93651e;
+}
+
+.result-eyebrow {
+  color: #20a99c;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.result-card h1 {
+  margin: 12px 0;
+  color: #073b3a;
+  font-size: clamp(28px, 5vw, 38px);
+  font-weight: 800;
+  letter-spacing: -1.2px;
+}
+
+.result-description {
+  max-width: 480px;
+  margin: 0 auto;
+  color: #71817e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.result-amount {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 32px 0 25px;
+  padding: 20px 22px;
+  border: 1px solid #dcece8;
+  border-radius: 13px;
+  background: #f5fbf9;
+  text-align: left;
+}
+
+.result-amount span {
+  color: #71817e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.result-amount strong {
+  color: #073b3a;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.result-details {
+  margin-bottom: 30px;
+  padding: 5px 0;
+  border-top: 1px solid #edf0ed;
+  text-align: left;
+}
+
+.result-details > div {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 2px;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.result-details span {
+  color: #82908d;
+  font-size: 13px;
+}
+
+.result-details strong {
+  max-width: 60%;
+  color: #244744;
+  font-size: 13px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.result-details .status-success {
+  color: #168653;
+}
+
+.result-details .status-failed {
+  color: #d64d3e;
+}
+
+.result-primary-btn {
+  display: flex;
+  width: 100%;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #073b3a;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.result-primary-btn:hover {
+  transform: translateY(-2px);
+  background: #20a99c;
+}
+
+.result-home-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #55736e;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.result-home-link:hover {
+  color: #20a99c;
+}
+
+.result-footer {
+  margin-top: 28px;
+  color: #82908d;
+  font-size: 12px;
+  text-align: center;
+}
+
+.result-empty {
+  margin-top: 70px;
+}
+
+.result-empty p {
+  margin: 12px 0 25px;
+  color: #71817e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .payment-result-page {
+    padding: 22px 14px;
+  }
+
+  .result-top {
+    margin-bottom: 24px;
+  }
+
+  .result-brand {
+    font-size: 19px;
+  }
+
+  .result-card {
+    padding: 35px 20px;
+    border-radius: 17px;
+  }
+
+  .result-amount {
+    padding: 17px;
+  }
+
+  .result-amount strong {
+    font-size: 21px;
+  }
+
+  .result-details > div {
+    gap: 12px;
+  }
+
+  .result-details span,
+  .result-details strong {
+    font-size: 12px;
+  }
+}

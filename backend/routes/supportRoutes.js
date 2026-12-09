@@ -1,0 +1,11 @@
+import express from "express";
+import {protect} from "../middleware/authMiddleware.js";
+import {supportWriteLimiter} from "../middleware/rateLimitMiddleware.js";
+import {createSupportTicket,listMySupportTickets,getMySupportTicket,listMySupportMessages,addMySupportMessage} from "../controllers/supportController.js";
+const router=express.Router();router.use(protect);
+router.post("/tickets",supportWriteLimiter,createSupportTicket);
+router.get("/tickets",listMySupportTickets);
+router.get("/tickets/:id/messages",listMySupportMessages);
+router.post("/tickets/:id/messages",supportWriteLimiter,addMySupportMessage);
+router.get("/tickets/:id",getMySupportTicket);
+export default router;

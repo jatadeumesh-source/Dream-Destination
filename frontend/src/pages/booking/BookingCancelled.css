@@ -1,0 +1,231 @@
+
+.booking-cancelled-page {
+  min-height: 100vh;
+  padding: 35px 20px;
+  background: #f4e9d8;
+  color: #183b39;
+}
+
+.cancelled-container {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.cancelled-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.cancelled-brand {
+  color: #073b3a;
+  font-size: 23px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.cancelled-brand span {
+  color: #20b8a8;
+}
+
+.cancelled-label {
+  color: #67817b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.cancelled-card {
+  padding: 42px;
+  border: 1px solid rgba(7, 59, 58, 0.08);
+  border-radius: 21px;
+  background: #fff;
+  box-shadow: 0 15px 45px rgba(7, 59, 58, 0.07);
+  text-align: center;
+}
+
+.cancelled-icon {
+  display: flex;
+  width: 72px;
+  height: 72px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 21px;
+  border-radius: 50%;
+  background: #fff0ed;
+  color: #d64d3e;
+  font-size: 43px;
+  font-weight: 500;
+}
+
+.cancelled-eyebrow {
+  color: #d06455;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.cancelled-card h1 {
+  margin: 12px 0;
+  color: #073b3a;
+  font-size: clamp(26px, 5vw, 34px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.cancelled-description {
+  max-width: 470px;
+  margin: 0 auto;
+  color: #71817e;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.cancelled-details {
+  margin-top: 30px;
+  padding: 22px;
+  border: 1px solid #e8efeb;
+  border-radius: 13px;
+  text-align: left;
+}
+
+.cancelled-details h2 {
+  margin: 0 0 15px;
+  color: #073b3a;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.cancelled-detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 14px 0;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.cancelled-detail-row:last-child {
+  border-bottom: none;
+}
+
+.cancelled-detail-row span {
+  color: #84938f;
+  font-size: 12px;
+}
+
+.cancelled-detail-row strong {
+  max-width: 60%;
+  color: #244744;
+  font-size: 12px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.cancelled-detail-row .cancelled-status {
+  color: #168653;
+}
+
+.cancelled-no-booking {
+  margin-top: 25px;
+  padding: 18px;
+  border-radius: 11px;
+  background: #f7faf8;
+  color: #71817e;
+  font-size: 13px;
+}
+
+.cancelled-notice {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 11px;
+  background: #fff7e9;
+  text-align: left;
+}
+
+.cancelled-notice strong {
+  color: #886b36;
+  font-size: 12px;
+}
+
+.cancelled-notice p {
+  margin: 7px 0 0;
+  color: #886b36;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.cancelled-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.cancelled-primary-btn,
+.cancelled-secondary-btn {
+  display: flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 17px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.cancelled-primary-btn {
+  background: #073b3a;
+  color: #fff;
+}
+
+.cancelled-primary-btn:hover {
+  background: #20a99c;
+}
+
+.cancelled-secondary-btn {
+  border: 1px solid #b9d5ce;
+  background: #fff;
+  color: #073b3a;
+}
+
+.cancelled-secondary-btn:hover {
+  background: #effaf7;
+}
+
+.cancelled-footer {
+  margin-top: 28px;
+  color: #82908d;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .booking-cancelled-page {
+    padding: 22px 13px;
+  }
+
+  .cancelled-brand {
+    font-size: 19px;
+  }
+
+  .cancelled-label {
+    font-size: 9px;
+  }
+
+  .cancelled-card {
+    padding: 30px 18px;
+    border-radius: 17px;
+  }
+
+  .cancelled-details {
+    padding: 16px;
+  }
+
+  .cancelled-actions {
+    grid-template-columns: 1fr;
+  }
+}

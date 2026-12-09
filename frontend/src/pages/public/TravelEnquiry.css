@@ -1,0 +1,500 @@
+
+.travel-enquiry-page {
+  background: #fffefa;
+  color: #183c39;
+}
+
+/* HERO */
+
+.enquiry-hero {
+  min-height: 390px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background:
+    url("https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1800")
+    center 50% / cover no-repeat;
+  color: #ffffff;
+}
+
+.enquiry-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(3, 35, 33, 0.88),
+    rgba(3, 35, 33, 0.48)
+  );
+}
+
+.enquiry-hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(1180px, 90%);
+  margin: 0 auto;
+  padding: 75px 0;
+}
+
+.enquiry-hero-content > span,
+.enquiry-sidebar-label {
+  color: #55d7c6;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.enquiry-hero h1 {
+  margin: 20px 0 12px;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+}
+
+.enquiry-hero-content > p {
+  max-width: 600px;
+  color: #e0ece8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.enquiry-breadcrumb {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+  color: #d3e6e0;
+  font-size: 12px;
+}
+
+.enquiry-breadcrumb a {
+  color: #55d7c6;
+  text-decoration: none;
+}
+
+/* MAIN */
+
+.enquiry-main {
+  padding: 85px 0 100px;
+}
+
+.enquiry-intro {
+  max-width: 650px;
+  margin-bottom: 45px;
+}
+
+.enquiry-intro h2 {
+  margin: 15px 0;
+  color: #073b3a;
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.enquiry-intro p {
+  color: #71817e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.enquiry-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  align-items: start;
+  gap: 30px;
+}
+
+/* FORM */
+
+.enquiry-form {
+  padding: 35px;
+  border: 1px solid #e5eeea;
+  border-radius: 9px;
+  background: #ffffff;
+  box-shadow: 0 12px 40px rgba(7, 59, 58, 0.05);
+}
+
+.enquiry-form-section {
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #eaf0ed;
+}
+
+.enquiry-form-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.enquiry-form-heading > span {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e3f6f1;
+  color: #138f84;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.enquiry-form-heading h3 {
+  margin: 0 0 5px;
+  color: #073b3a;
+  font-size: 18px;
+}
+
+.enquiry-form-heading p {
+  margin: 0;
+  color: #85938f;
+  font-size: 12px;
+}
+
+.enquiry-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 18px;
+}
+
+.enquiry-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.enquiry-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.enquiry-field label {
+  color: #244844;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.enquiry-field input,
+.enquiry-field select,
+.enquiry-field textarea {
+  width: 100%;
+  min-height: 49px;
+  padding: 13px 14px;
+  border: 1px solid #dce7e2;
+  border-radius: 5px;
+  outline: none;
+  background: #fcfdfc;
+  color: #183c39;
+  font-family: inherit;
+  font-size: 13px;
+  transition: 0.25s;
+}
+
+.enquiry-field textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.7;
+}
+
+.enquiry-field input:focus,
+.enquiry-field select:focus,
+.enquiry-field textarea:focus {
+  border-color: #20b8a8;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(32, 184, 168, 0.1);
+}
+
+.enquiry-field input::placeholder,
+.enquiry-field textarea::placeholder {
+  color: #a3afaa;
+}
+
+/* SUBMIT */
+
+.enquiry-submit-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.enquiry-submit-area p {
+  margin: 0;
+  color: #87938f;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.enquiry-submit-btn {
+  min-height: 51px;
+  padding: 0 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  border: none;
+  border-radius: 5px;
+  background: #073b3a;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.enquiry-submit-btn:hover {
+  background: #20a99b;
+  transform: translateY(-2px);
+}
+
+/* SIDEBAR */
+
+.enquiry-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.enquiry-sidebar-card {
+  padding: 28px 23px;
+  border-radius: 8px;
+  background: #073b3a;
+  color: #ffffff;
+}
+
+.enquiry-sidebar-card h3 {
+  margin: 17px 0 13px;
+  font-size: 25px;
+  line-height: 1.3;
+}
+
+.enquiry-sidebar-card > p {
+  color: #ccdfd9;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.enquiry-benefit {
+  display: flex;
+  gap: 13px;
+  margin-top: 26px;
+}
+
+.enquiry-benefit > span {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(85, 215, 198, 0.15);
+  color: #55d7c6;
+  font-size: 18px;
+}
+
+.enquiry-benefit strong,
+.enquiry-benefit small {
+  display: block;
+}
+
+.enquiry-benefit strong {
+  margin-bottom: 5px;
+  font-size: 12px;
+}
+
+.enquiry-benefit small {
+  color: #b8cfca;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.enquiry-help-card {
+  padding: 25px;
+  border: 1px solid #e2ece7;
+  border-radius: 8px;
+  background: #f4f9f6;
+}
+
+.enquiry-help-card h3 {
+  margin: 0 0 10px;
+  color: #073b3a;
+  font-size: 19px;
+}
+
+.enquiry-help-card p {
+  color: #71817e;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.enquiry-help-card a {
+  color: #138f84;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.enquiry-sidebar-image {
+  min-height: 240px;
+  position: relative;
+  display: flex;
+  align-items: end;
+  padding: 22px;
+  border-radius: 8px;
+  overflow: hidden;
+  background:
+    linear-gradient(0deg, rgba(3, 35, 33, 0.9), transparent 90%),
+    url("https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800")
+    center / cover no-repeat;
+}
+
+.enquiry-sidebar-image span {
+  color: #55d7c6;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.enquiry-sidebar-image h3 {
+  margin: 10px 0 0;
+  color: #ffffff;
+  font-size: 23px;
+  line-height: 1.3;
+}
+
+/* SUCCESS PAGE */
+
+.enquiry-success-page {
+  min-height: 75vh;
+  padding: 80px 20px;
+  display: grid;
+  place-items: center;
+  background: #f2f8f5;
+}
+
+.enquiry-success-card {
+  width: min(600px, 100%);
+  padding: 45px;
+  border-radius: 10px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 12px 45px rgba(7, 59, 58, 0.08);
+}
+
+.enquiry-success-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e0f6ee;
+  color: #138f84;
+  font-size: 36px;
+}
+
+.enquiry-success-card h1 {
+  margin: 15px 0;
+  color: #073b3a;
+  font-size: 32px;
+}
+
+.enquiry-success-card > p {
+  color: #71817e;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.enquiry-summary {
+  margin: 28px 0;
+  padding: 22px;
+  border-radius: 7px;
+  background: #f4f9f6;
+  text-align: left;
+}
+
+.enquiry-summary h3 {
+  margin: 0 0 17px;
+  color: #073b3a;
+}
+
+.enquiry-summary p {
+  margin: 10px 0;
+  color: #60736e;
+  font-size: 12px;
+}
+
+.enquiry-demo-note {
+  padding: 12px;
+  border-radius: 5px;
+  background: #fff5df;
+  color: #80632a !important;
+  font-size: 11px !important;
+}
+
+.enquiry-success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.enquiry-home-link {
+  display: inline-flex;
+  align-items: center;
+  color: #138f84;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .enquiry-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .enquiry-sidebar-card {
+    grid-row: span 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .enquiry-hero {
+    min-height: 340px;
+  }
+
+  .enquiry-main {
+    padding: 60px 0;
+  }
+
+  .enquiry-form {
+    padding: 22px 17px;
+  }
+
+  .enquiry-field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-field.full-width {
+    grid-column: auto;
+  }
+
+  .enquiry-sidebar {
+    display: flex;
+  }
+
+  .enquiry-success-card {
+    padding: 30px 18px;
+  }
+
+  .enquiry-success-card h1 {
+    font-size: 26px;
+  }
+
+  .enquiry-submit-btn {
+    width: 100%;
+  }
+}

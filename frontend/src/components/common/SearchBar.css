@@ -1,0 +1,90 @@
+
+
+.search-bar {
+  width: 100%;
+  max-width: 650px;
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 7px 6px 18px;
+  background: #ffffff;
+  border: 1px solid #dce8e3;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(7, 59, 58, 0.08);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-bar:focus-within {
+  border-color: #20b8a8;
+  box-shadow: 0 0 0 3px rgba(32, 184, 168, 0.12);
+}
+
+.search-icon {
+  color: #20a99b;
+  font-size: 27px;
+  line-height: 1;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #073b3a;
+  font-size: 14px;
+}
+
+.search-bar input::placeholder {
+  color: #9aaba6;
+}
+
+.search-clear-btn {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 50%;
+  background: #edf4f1;
+  color: #526b64;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.search-submit-btn {
+  min-height: 44px;
+  padding: 0 22px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 7px;
+  background: #20b8a8;
+  color: #073b3a;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.search-submit-btn:hover {
+  background: #d5a65a;
+}
+
+@media (max-width: 480px) {
+  .search-bar {
+    min-height: 52px;
+    gap: 8px;
+    padding-left: 12px;
+  }
+
+  .search-bar input {
+    font-size: 12px;
+  }
+
+  .search-submit-btn {
+    min-height: 40px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+}

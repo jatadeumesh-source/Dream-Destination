@@ -1,0 +1,15 @@
+import express from "express";
+import {protect,authorize} from "../middleware/authMiddleware.js";
+import {adminContactSubmissionLimiter} from "../middleware/rateLimitMiddleware.js";
+import {listContactInquiries,getContactInquiry,updateContactInquiryStatus} from "../controllers/contactController.js";
+import {adminListEnquiries,adminGetEnquiry,adminUpdateEnquiryStatus} from "../controllers/enquiryController.js";
+import {adminListSupportTickets,adminGetSupportTicket,adminListSupportMessages,adminAddSupportMessage,adminUpdateSupportStatus} from "../controllers/supportController.js";
+import {adminListReviews,moderateReview} from "../controllers/reviewController.js";
+import {adminListCommunityPosts,moderateCommunityPost} from "../controllers/communityController.js";
+const router=express.Router();router.use(protect,authorize("admin","super_admin"));
+router.get("/contact-inquiries",listContactInquiries);router.get("/contact-inquiries/:id",getContactInquiry);router.patch("/contact-inquiries/:id/status",adminContactSubmissionLimiter,updateContactInquiryStatus);
+router.get("/enquiries",adminListEnquiries);router.get("/enquiries/:id",adminGetEnquiry);router.patch("/enquiries/:id/status",adminContactSubmissionLimiter,adminUpdateEnquiryStatus);
+router.get("/support/tickets",adminListSupportTickets);router.get("/support/tickets/:id/messages",adminListSupportMessages);router.post("/support/tickets/:id/messages",adminContactSubmissionLimiter,adminAddSupportMessage);router.patch("/support/tickets/:id/status",adminContactSubmissionLimiter,adminUpdateSupportStatus);router.get("/support/tickets/:id",adminGetSupportTicket);
+router.get("/reviews",adminListReviews);router.patch("/reviews/:id/status",adminContactSubmissionLimiter,moderateReview);
+router.get("/community/posts",adminListCommunityPosts);router.patch("/community/posts/:id/status",adminContactSubmissionLimiter,moderateCommunityPost);
+export default router;
