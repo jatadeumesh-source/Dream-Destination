@@ -1,5 +1,5 @@
-CREATE DATABASE IF NOT EXISTS dream_destination;
-USE dream_destination;
+CREATE DATABASE Dream_Destination;
+USE Dream_Destination;
 
 CREATE TABLE states (
     id INT AUTO_INCREMENT PRIMARY KEY,

@@ -1,4 +1,4 @@
-USE dream_destination;
+USE Dream_Destination;
 
 INSERT INTO states (state_name, state_slug)
 VALUES
