@@ -1,0 +1,2 @@
+-- Foreign key relationships are already created
+-- inside schema.sql.
